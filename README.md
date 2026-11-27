@@ -17,11 +17,12 @@
 - **Detección Resiliente**: Prioridad máxima en el filtrado de NFC (1000) para evitar diálogos del sistema.
 
 ### 🎓 Control de Asistencia Académica
-- **Calendario Inteligente**: Gestión automática de cuatrimestres (Q1/Q2), festivos y periodos de exámenes.
-- **Horarios Flexibles**: Soporte para clases de Teoría (T) y Práctica (P) con detalles de aula, piso y edificio.
-- **Gestión de Excepciones**: Modifica el horario de un día específico sin alterar el calendario base (útil para cambios puntuales o recuperaciones).
-- **Estadísticas en Tiempo Real**: Seguimiento visual de clases asistidas, perdidas y próximas, con cálculo automático de porcentajes.
-- **Exportación de Datos**: Generación de informes en formato JSON y PDF para auditoría personal.
+
+    - **Calendario Inteligente**: Gestión automática de cuatrimestres (Q1/Q2), festivos y periodos de exámenes.
+    - **Horarios Flexibles**: Soporte para clases de Teoría (T) y Práctica (P) con detalles de aula, piso y edificio.
+    - **Gestión de Excepciones**: Modifica el horario de un día específico sin alterar el calendario base (útil para cambios puntuales o recuperaciones).
+    - **Estadísticas en Tiempo Real**: Seguimiento visual de clases asistidas, perdidas y próximas, con cálculo automático de porcentajes.
+    - **Exportación de Datos**: Generación de informes en formato JSON y PDF para auditoría personal.
 
 ---
 
